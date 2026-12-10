@@ -193,7 +193,8 @@ Property Editors are:
 
 ### [v8.0](https://github.com/leekelleher/umbraco-contentment/releases/tag/8.0.0)
 
-- ???
+- Added Umbraco Search property value handlers
+
 
 ## v9 _(June 2027)_
 
