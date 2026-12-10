@@ -14,7 +14,6 @@ namespace Umbraco.Community.Contentment.DataEditors
     {
         internal const string DataEditorAlias = Constants.Internals.DataEditorAliasPrefix + "TextboxList";
         internal const string DataEditorName = Constants.Internals.DataEditorNamePrefix + "Textbox List";
-        internal const string DataEditorViewPath = Constants.Internals.EditorsPathRoot + "textbox-list.html";
         internal const string DataEditorIcon = "icon-thumbnail-list";
         internal const string DataEditorUiAlias = Constants.Internals.DataEditorUiAliasPrefix + "TextboxList";
 
@@ -33,7 +32,7 @@ namespace Umbraco.Community.Contentment.DataEditors
 
         public IDictionary<string, object>? DefaultConfiguration => default;
 
-        public IPropertyIndexValueFactory PropertyIndexValueFactory => new DefaultPropertyIndexValueFactory();
+        public bool ArePropertyValuesEquivalent(object? editedValue, object? publishedValue) => Equals(editedValue, publishedValue);
 
         public TextboxListDataEditor(
             IShortStringHelper shortStringHelper,

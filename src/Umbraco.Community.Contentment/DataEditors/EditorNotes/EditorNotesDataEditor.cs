@@ -15,7 +15,6 @@ namespace Umbraco.Community.Contentment.DataEditors
     {
         internal const string DataEditorAlias = Constants.Internals.DataEditorAliasPrefix + "EditorNotes";
         internal const string DataEditorName = Constants.Internals.DataEditorNamePrefix + "Editor Notes";
-        internal const string DataEditorViewPath = Constants.Internals.EditorsPathRoot + "editor-notes.html";
         internal const string DataEditorIcon = "icon-alert-alt";
         internal const string DataEditorUiAlias = Constants.Internals.DataEditorUiAliasPrefix + "EditorNotes";
 
@@ -42,7 +41,7 @@ namespace Umbraco.Community.Contentment.DataEditors
 
         public IDictionary<string, object>? DefaultConfiguration => default;
 
-        public IPropertyIndexValueFactory PropertyIndexValueFactory => new DefaultPropertyIndexValueFactory();
+        public bool ArePropertyValuesEquivalent(object? editedValue, object? publishedValue) => Equals(editedValue, publishedValue);
 
         public IConfigurationEditor GetConfigurationEditor() => new ConfigurationEditor();
 
